@@ -3,9 +3,9 @@
 Computer Engineering student at KMITL interested in full-stack software development, practical systems, and user-centered design.
 
 #### 🛠️ Tech Stack & Tools
-- **Languages:** Python, C/C++, C#, JavaScript, HTML, CSS
-- **Frameworks & Libraries:** React, Node.js
-- **Tools & Platforms:** VS Code, Git, GitHub, Figma
+- **Languages:** C, C#, JavaScript, HTML, CSS
+- **Views & Embedded:** Razor Views (`.cshtml`), STM32 HAL
+- **Tools & Design:** STM32CubeMX, STM32CubeIDE, Git, GitHub, Figma
 
 #### 📌 Selected Work
 - **Meow Web Application** — Built selected frontend and backend features using C#, `.cshtml`, and CSS alongside UI design in Figma.
